@@ -2,3 +2,10 @@
 Joust/bin/
 Joust/bin/Joust.class
 Joust/bin/Player.class
+bin/Block.class
+bin/Block$Type.class
+bin/Joust.class
+bin/Map.class
+bin/Player.class
+bin/Powerup.class
+bin/Powerup$Type.class
